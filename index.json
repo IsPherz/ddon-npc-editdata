@@ -1,0 +1,5694 @@
+{
+  "author": "yokaisparda",
+  "game": "Dragon's Dogma Online (PC)",
+  "source_tool": "https://github.com/IsPherz/edt2dat",
+  "generated": "2026-07-16T01:10:52Z",
+  "ok_count": 678,
+  "fail_count": 43,
+  "presets": [
+    {
+      "name": "Abbas",
+      "id": 704,
+      "arc": "n0704.arc",
+      "gender": "Male",
+      "file": "presets/Abbas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Abram",
+      "id": 4744,
+      "arc": "n4744.arc",
+      "gender": "Male",
+      "file": "presets/Abram.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Achille",
+      "id": 587,
+      "arc": "n0587.arc",
+      "gender": "Male",
+      "file": "presets/Achille.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Actaeon",
+      "id": 2300,
+      "arc": "n2300.arc",
+      "gender": "Male",
+      "file": "presets/Actaeon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "AdairDonnchadh0",
+      "id": 4510,
+      "arc": "n4510.arc",
+      "gender": "Male",
+      "file": "presets/AdairDonnchadh0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "AdairDonnchadh1",
+      "id": 4903,
+      "arc": "n4903.arc",
+      "gender": "Male",
+      "file": "presets/AdairDonnchadh1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "AdairDonnchadh2",
+      "id": 4926,
+      "arc": "n4926.arc",
+      "gender": "Male",
+      "file": "presets/AdairDonnchadh2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "AdairDonnchadh3",
+      "id": 4985,
+      "arc": "n4985.arc",
+      "gender": "Male",
+      "file": "presets/AdairDonnchadh3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Adelin",
+      "id": 2708,
+      "arc": "n2708.arc",
+      "gender": "Female",
+      "file": "presets/Adelin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Adem",
+      "id": 2958,
+      "arc": "n2958.arc",
+      "gender": "Male",
+      "file": "presets/Adem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Aidan",
+      "id": 679,
+      "arc": "n0679.arc",
+      "gender": "Female",
+      "file": "presets/Aidan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Aidas",
+      "id": 4720,
+      "arc": "n4720.arc",
+      "gender": "Male",
+      "file": "presets/Aidas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Akgis",
+      "id": 3104,
+      "arc": "n3104.arc",
+      "gender": "Female",
+      "file": "presets/Akgis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Akim",
+      "id": 1206,
+      "arc": "n1206.arc",
+      "gender": "Male",
+      "file": "presets/Akim.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alan0",
+      "id": 1027,
+      "arc": "n1027.arc",
+      "gender": "Male",
+      "file": "presets/Alan0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alan1",
+      "id": 4965,
+      "arc": "n4965.arc",
+      "gender": "Male",
+      "file": "presets/Alan1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Albe",
+      "id": 2551,
+      "arc": "n2551.arc",
+      "gender": "Male",
+      "file": "presets/Albe.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alfred",
+      "id": 1313,
+      "arc": "n1313.arc",
+      "gender": "Male",
+      "file": "presets/Alfred.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alkane",
+      "id": 1403,
+      "arc": "n1403.arc",
+      "gender": "Male",
+      "file": "presets/Alkane.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Allen",
+      "id": 1031,
+      "arc": "n1031.arc",
+      "gender": "Male",
+      "file": "presets/Allen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alma",
+      "id": 1411,
+      "arc": "n1411.arc",
+      "gender": "Female",
+      "file": "presets/Alma.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alvar",
+      "id": 2102,
+      "arc": "n2102.arc",
+      "gender": "Male",
+      "file": "presets/Alvar.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Alvin",
+      "id": 2856,
+      "arc": "n2856.arc",
+      "gender": "Male",
+      "file": "presets/Alvin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Andrea",
+      "id": 2802,
+      "arc": "n2802.arc",
+      "gender": "Female",
+      "file": "presets/Andrea.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Anelian",
+      "id": 4754,
+      "arc": "n4754.arc",
+      "gender": "Male",
+      "file": "presets/Anelian.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Angelo0",
+      "id": 4714,
+      "arc": "n4714.arc",
+      "gender": "Male",
+      "file": "presets/Angelo0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Angelo1",
+      "id": 4913,
+      "arc": "n4913.arc",
+      "gender": "Male",
+      "file": "presets/Angelo1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Angelo2",
+      "id": 4983,
+      "arc": "n4983.arc",
+      "gender": "Male",
+      "file": "presets/Angelo2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Angelo3",
+      "id": 4996,
+      "arc": "n4996.arc",
+      "gender": "Male",
+      "file": "presets/Angelo3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Angelo4",
+      "id": 4997,
+      "arc": "n4997.arc",
+      "gender": "Male",
+      "file": "presets/Angelo4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Anise",
+      "id": 1211,
+      "arc": "n1211.arc",
+      "gender": "Female",
+      "file": "presets/Anise.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Anita0",
+      "id": 3001,
+      "arc": "n3001.arc",
+      "gender": "Female",
+      "file": "presets/Anita0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Anita1",
+      "id": 607,
+      "arc": "n0607.arc",
+      "gender": "Female",
+      "file": "presets/Anita1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Anna",
+      "id": 601,
+      "arc": "n0601.arc",
+      "gender": "Female",
+      "file": "presets/Anna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Archibald0",
+      "id": 1028,
+      "arc": "n1028.arc",
+      "gender": "Male",
+      "file": "presets/Archibald0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Archibald1",
+      "id": 4905,
+      "arc": "n4905.arc",
+      "gender": "Male",
+      "file": "presets/Archibald1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ariadne",
+      "id": 2303,
+      "arc": "n2303.arc",
+      "gender": "Female",
+      "file": "presets/Ariadne.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier0",
+      "id": 4730,
+      "arc": "n4730.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier1",
+      "id": 4731,
+      "arc": "n4731.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier10",
+      "id": 533,
+      "arc": "n0533.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier10.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier11",
+      "id": 534,
+      "arc": "n0534.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier11.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier12",
+      "id": 535,
+      "arc": "n0535.arc",
+      "gender": "Female",
+      "file": "presets/ArisenCorpsRegimentalSoldier12.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier2",
+      "id": 4732,
+      "arc": "n4732.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier3",
+      "id": 4733,
+      "arc": "n4733.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier4",
+      "id": 4734,
+      "arc": "n4734.arc",
+      "gender": "Female",
+      "file": "presets/ArisenCorpsRegimentalSoldier4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier5",
+      "id": 4736,
+      "arc": "n4736.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier5.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier6",
+      "id": 529,
+      "arc": "n0529.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier6.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier7",
+      "id": 530,
+      "arc": "n0530.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier7.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier8",
+      "id": 531,
+      "arc": "n0531.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier8.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ArisenCorpsRegimentalSoldier9",
+      "id": 532,
+      "arc": "n0532.arc",
+      "gender": "Male",
+      "file": "presets/ArisenCorpsRegimentalSoldier9.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Arthfael",
+      "id": 2600,
+      "arc": "n2600.arc",
+      "gender": "Male",
+      "file": "presets/Arthfael.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Artin",
+      "id": 3055,
+      "arc": "n3055.arc",
+      "gender": "Male",
+      "file": "presets/Artin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Asena",
+      "id": 2907,
+      "arc": "n2907.arc",
+      "gender": "Female",
+      "file": "presets/Asena.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ashe",
+      "id": 3303,
+      "arc": "n3303.arc",
+      "gender": "Female",
+      "file": "presets/Ashe.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ashton",
+      "id": 4769,
+      "arc": "n4769.arc",
+      "gender": "Male",
+      "file": "presets/Ashton.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Aslan",
+      "id": 2853,
+      "arc": "n2853.arc",
+      "gender": "Male",
+      "file": "presets/Aslan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Audran",
+      "id": 2502,
+      "arc": "n2502.arc",
+      "gender": "Male",
+      "file": "presets/Audran.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "August",
+      "id": 515,
+      "arc": "n0515.arc",
+      "gender": "Male",
+      "file": "presets/August.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Augusto",
+      "id": 1708,
+      "arc": "n1708.arc",
+      "gender": "Male",
+      "file": "presets/Augusto.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Axel",
+      "id": 3250,
+      "arc": "n3250.arc",
+      "gender": "Male",
+      "file": "presets/Axel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Aysel",
+      "id": 3110,
+      "arc": "n3110.arc",
+      "gender": "Female",
+      "file": "presets/Aysel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bacias",
+      "id": 4512,
+      "arc": "n4512.arc",
+      "gender": "Male",
+      "file": "presets/Bacias.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bandit0",
+      "id": 522,
+      "arc": "n0522.arc",
+      "gender": "Male",
+      "file": "presets/Bandit0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Barbara",
+      "id": 3116,
+      "arc": "n3116.arc",
+      "gender": "Female",
+      "file": "presets/Barbara.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Barclay",
+      "id": 1402,
+      "arc": "n1402.arc",
+      "gender": "Male",
+      "file": "presets/Barclay.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Baris",
+      "id": 3302,
+      "arc": "n3302.arc",
+      "gender": "Male",
+      "file": "presets/Baris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Barris",
+      "id": 603,
+      "arc": "n0603.arc",
+      "gender": "Male",
+      "file": "presets/Barris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Barry",
+      "id": 3268,
+      "arc": "n3268.arc",
+      "gender": "Male",
+      "file": "presets/Barry.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bart",
+      "id": 2859,
+      "arc": "n2859.arc",
+      "gender": "Male",
+      "file": "presets/Bart.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Barton",
+      "id": 1024,
+      "arc": "n1024.arc",
+      "gender": "Male",
+      "file": "presets/Barton.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Basil",
+      "id": 711,
+      "arc": "n0711.arc",
+      "gender": "Male",
+      "file": "presets/Basil.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Basit",
+      "id": 691,
+      "arc": "n0691.arc",
+      "gender": "Male",
+      "file": "presets/Basit.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bayard",
+      "id": 4504,
+      "arc": "n4504.arc",
+      "gender": "Male",
+      "file": "presets/Bayard.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Beatrix",
+      "id": 2301,
+      "arc": "n2301.arc",
+      "gender": "Female",
+      "file": "presets/Beatrix.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Berce",
+      "id": 579,
+      "arc": "n0579.arc",
+      "gender": "Male",
+      "file": "presets/Berce.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Berenas",
+      "id": 2753,
+      "arc": "n2753.arc",
+      "gender": "Male",
+      "file": "presets/Berenas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Berg",
+      "id": 3057,
+      "arc": "n3057.arc",
+      "gender": "Male",
+      "file": "presets/Berg.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bertha",
+      "id": 33,
+      "arc": "n0033.arc",
+      "gender": "Female",
+      "file": "presets/Bertha.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "BerthasBanditGroup0",
+      "id": 662,
+      "arc": "n0662.arc",
+      "gender": "Male",
+      "file": "presets/BerthasBanditGroup0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "BerthasBanditGroup1",
+      "id": 663,
+      "arc": "n0663.arc",
+      "gender": "Male",
+      "file": "presets/BerthasBanditGroup1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "BerthasBanditGroup2",
+      "id": 664,
+      "arc": "n0664.arc",
+      "gender": "Female",
+      "file": "presets/BerthasBanditGroup2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bertrand",
+      "id": 549,
+      "arc": "n0549.arc",
+      "gender": "Male",
+      "file": "presets/Bertrand.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Beste",
+      "id": 3118,
+      "arc": "n3118.arc",
+      "gender": "Female",
+      "file": "presets/Beste.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Beza",
+      "id": 3144,
+      "arc": "n3144.arc",
+      "gender": "Female",
+      "file": "presets/Beza.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bilge",
+      "id": 3117,
+      "arc": "n3117.arc",
+      "gender": "Male",
+      "file": "presets/Bilge.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Blair",
+      "id": 4760,
+      "arc": "n4760.arc",
+      "gender": "Male",
+      "file": "presets/Blair.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Boadicea",
+      "id": 2707,
+      "arc": "n2707.arc",
+      "gender": "Female",
+      "file": "presets/Boadicea.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bob",
+      "id": 1307,
+      "arc": "n1307.arc",
+      "gender": "Male",
+      "file": "presets/Bob.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Boris",
+      "id": 2806,
+      "arc": "n2806.arc",
+      "gender": "Male",
+      "file": "presets/Boris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Brad",
+      "id": 676,
+      "arc": "n0676.arc",
+      "gender": "Male",
+      "file": "presets/Brad.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Braden",
+      "id": 555,
+      "arc": "n0555.arc",
+      "gender": "Male",
+      "file": "presets/Braden.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Brandon",
+      "id": 1702,
+      "arc": "n1702.arc",
+      "gender": "Male",
+      "file": "presets/Brandon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Brett",
+      "id": 2906,
+      "arc": "n2906.arc",
+      "gender": "Male",
+      "file": "presets/Brett.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bridgette",
+      "id": 1613,
+      "arc": "n1613.arc",
+      "gender": "Female",
+      "file": "presets/Bridgette.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bruce",
+      "id": 585,
+      "arc": "n0585.arc",
+      "gender": "Male",
+      "file": "presets/Bruce.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Bruno",
+      "id": 2801,
+      "arc": "n2801.arc",
+      "gender": "Male",
+      "file": "presets/Bruno.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Burj",
+      "id": 4777,
+      "arc": "n4777.arc",
+      "gender": "Female",
+      "file": "presets/Burj.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Byram",
+      "id": 3105,
+      "arc": "n3105.arc",
+      "gender": "Male",
+      "file": "presets/Byram.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cadell",
+      "id": 4750,
+      "arc": "n4750.arc",
+      "gender": "Male",
+      "file": "presets/Cadell.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cain",
+      "id": 1410,
+      "arc": "n1410.arc",
+      "gender": "Male",
+      "file": "presets/Cain.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cameron0",
+      "id": 1030,
+      "arc": "n1030.arc",
+      "gender": "Female",
+      "file": "presets/Cameron0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cameron1",
+      "id": 4966,
+      "arc": "n4966.arc",
+      "gender": "Female",
+      "file": "presets/Cameron1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Camus",
+      "id": 2107,
+      "arc": "n2107.arc",
+      "gender": "Male",
+      "file": "presets/Camus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cana",
+      "id": 4762,
+      "arc": "n4762.arc",
+      "gender": "Male",
+      "file": "presets/Cana.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Caradoc",
+      "id": 914,
+      "arc": "n0914.arc",
+      "gender": "Male",
+      "file": "presets/Caradoc.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Carl",
+      "id": 4705,
+      "arc": "n4705.arc",
+      "gender": "Male",
+      "file": "presets/Carl.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Carlotta",
+      "id": 2805,
+      "arc": "n2805.arc",
+      "gender": "Female",
+      "file": "presets/Carlotta.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Carrie0",
+      "id": 4901,
+      "arc": "n4901.arc",
+      "gender": "Female",
+      "file": "presets/Carrie0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Carrie1",
+      "id": 4992,
+      "arc": "n4992.arc",
+      "gender": "Female",
+      "file": "presets/Carrie1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Carrie2",
+      "id": 580,
+      "arc": "n0580.arc",
+      "gender": "Female",
+      "file": "presets/Carrie2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Casey",
+      "id": 1801,
+      "arc": "n1801.arc",
+      "gender": "Female",
+      "file": "presets/Casey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cecily0",
+      "id": 20,
+      "arc": "n0020.arc",
+      "gender": "Female",
+      "file": "presets/Cecily0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cecily1",
+      "id": 4920,
+      "arc": "n4920.arc",
+      "gender": "Female",
+      "file": "presets/Cecily1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cedric",
+      "id": 1405,
+      "arc": "n1405.arc",
+      "gender": "Male",
+      "file": "presets/Cedric.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Charles",
+      "id": 4728,
+      "arc": "n4728.arc",
+      "gender": "Male",
+      "file": "presets/Charles.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Charleston",
+      "id": 1022,
+      "arc": "n1022.arc",
+      "gender": "Male",
+      "file": "presets/Charleston.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Chawla",
+      "id": 709,
+      "arc": "n0709.arc",
+      "gender": "Female",
+      "file": "presets/Chawla.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Chester0",
+      "id": 4505,
+      "arc": "n4505.arc",
+      "gender": "Male",
+      "file": "presets/Chester0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Chester1",
+      "id": 4970,
+      "arc": "n4970.arc",
+      "gender": "Male",
+      "file": "presets/Chester1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Child0",
+      "id": 701,
+      "arc": "n0701.arc",
+      "gender": "Female",
+      "file": "presets/Child0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Child1",
+      "id": 702,
+      "arc": "n0702.arc",
+      "gender": "Male",
+      "file": "presets/Child1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Child2",
+      "id": 703,
+      "arc": "n0703.arc",
+      "gender": "Male",
+      "file": "presets/Child2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Chloe",
+      "id": 1212,
+      "arc": "n1212.arc",
+      "gender": "Female",
+      "file": "presets/Chloe.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Christine",
+      "id": 4506,
+      "arc": "n4506.arc",
+      "gender": "Female",
+      "file": "presets/Christine.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Christoph",
+      "id": 513,
+      "arc": "n0513.arc",
+      "gender": "Male",
+      "file": "presets/Christoph.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Chunk",
+      "id": 1602,
+      "arc": "n1602.arc",
+      "gender": "Male",
+      "file": "presets/Chunk.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ciaran",
+      "id": 2700,
+      "arc": "n2700.arc",
+      "gender": "Male",
+      "file": "presets/Ciaran.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Clarissa",
+      "id": 2400,
+      "arc": "n2400.arc",
+      "gender": "Female",
+      "file": "presets/Clarissa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Colette",
+      "id": 1001,
+      "arc": "n1001.arc",
+      "gender": "Female",
+      "file": "presets/Colette.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Conan",
+      "id": 2702,
+      "arc": "n2702.arc",
+      "gender": "Male",
+      "file": "presets/Conan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Corentin",
+      "id": 560,
+      "arc": "n0560.arc",
+      "gender": "Male",
+      "file": "presets/Corentin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cornelia0",
+      "id": 1025,
+      "arc": "n1025.arc",
+      "gender": "Female",
+      "file": "presets/Cornelia0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cornelia1",
+      "id": 4964,
+      "arc": "n4964.arc",
+      "gender": "Female",
+      "file": "presets/Cornelia1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cory",
+      "id": 3350,
+      "arc": "n3350.arc",
+      "gender": "Male",
+      "file": "presets/Cory.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Craig0",
+      "id": 1047,
+      "arc": "n1047.arc",
+      "gender": "Male",
+      "file": "presets/Craig0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Craig1",
+      "id": 4989,
+      "arc": "n4989.arc",
+      "gender": "Male",
+      "file": "presets/Craig1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cromwell",
+      "id": 1619,
+      "arc": "n1619.arc",
+      "gender": "Male",
+      "file": "presets/Cromwell.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Curtis",
+      "id": 2890,
+      "arc": "n2890.arc",
+      "gender": "Male",
+      "file": "presets/Curtis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cyril",
+      "id": 576,
+      "arc": "n0576.arc",
+      "gender": "Male",
+      "file": "presets/Cyril.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Cyrus",
+      "id": 1900,
+      "arc": "n1900.arc",
+      "gender": "Male",
+      "file": "presets/Cyrus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dalia",
+      "id": 516,
+      "arc": "n0516.arc",
+      "gender": "Female",
+      "file": "presets/Dalia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Damad0",
+      "id": 3003,
+      "arc": "n3003.arc",
+      "gender": "Male",
+      "file": "presets/Damad0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Damad1",
+      "id": 609,
+      "arc": "n0609.arc",
+      "gender": "Male",
+      "file": "presets/Damad1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dan",
+      "id": 3112,
+      "arc": "n3112.arc",
+      "gender": "Male",
+      "file": "presets/Dan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dana",
+      "id": 596,
+      "arc": "n0596.arc",
+      "gender": "Female",
+      "file": "presets/Dana.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Daren",
+      "id": 2755,
+      "arc": "n2755.arc",
+      "gender": "Male",
+      "file": "presets/Daren.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Darin",
+      "id": 2555,
+      "arc": "n2555.arc",
+      "gender": "Female",
+      "file": "presets/Darin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dean",
+      "id": 597,
+      "arc": "n0597.arc",
+      "gender": "Male",
+      "file": "presets/Dean.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Deleen",
+      "id": 2513,
+      "arc": "n2513.arc",
+      "gender": "Female",
+      "file": "presets/Deleen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Demir",
+      "id": 3258,
+      "arc": "n3258.arc",
+      "gender": "Male",
+      "file": "presets/Demir.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dennis",
+      "id": 3056,
+      "arc": "n3056.arc",
+      "gender": "Male",
+      "file": "presets/Dennis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Deredo",
+      "id": 2101,
+      "arc": "n2101.arc",
+      "gender": "Male",
+      "file": "presets/Deredo.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Derek",
+      "id": 656,
+      "arc": "n0656.arc",
+      "gender": "Male",
+      "file": "presets/Derek.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dewey",
+      "id": 2510,
+      "arc": "n2510.arc",
+      "gender": "Male",
+      "file": "presets/Dewey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Diadora",
+      "id": 4757,
+      "arc": "n4757.arc",
+      "gender": "Female",
+      "file": "presets/Diadora.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Diamantes9",
+      "id": 9,
+      "arc": "n0009.arc",
+      "gender": "Male",
+      "file": "presets/Diamantes9.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dian",
+      "id": 4507,
+      "arc": "n4507.arc",
+      "gender": "Male",
+      "file": "presets/Dian.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dikka",
+      "id": 1904,
+      "arc": "n1904.arc",
+      "gender": "Male",
+      "file": "presets/Dikka.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dingus",
+      "id": 2601,
+      "arc": "n2601.arc",
+      "gender": "Male",
+      "file": "presets/Dingus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dion",
+      "id": 1805,
+      "arc": "n1805.arc",
+      "gender": "Male",
+      "file": "presets/Dion.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dirith0",
+      "id": 4971,
+      "arc": "n4971.arc",
+      "gender": "Female",
+      "file": "presets/Dirith0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dirith1",
+      "id": 559,
+      "arc": "n0559.arc",
+      "gender": "Female",
+      "file": "presets/Dirith1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "DisguisedGurdolin",
+      "id": 4909,
+      "arc": "n4909.arc",
+      "gender": "Male",
+      "file": "presets/DisguisedGurdolin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Doherty",
+      "id": 2620,
+      "arc": "n2620.arc",
+      "gender": "Male",
+      "file": "presets/Doherty.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dolkey",
+      "id": 584,
+      "arc": "n0584.arc",
+      "gender": "Male",
+      "file": "presets/Dolkey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Donnell",
+      "id": 1312,
+      "arc": "n1312.arc",
+      "gender": "Male",
+      "file": "presets/Donnell.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Doris",
+      "id": 3200,
+      "arc": "n3200.arc",
+      "gender": "Female",
+      "file": "presets/Doris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dorothea",
+      "id": 1600,
+      "arc": "n1600.arc",
+      "gender": "Female",
+      "file": "presets/Dorothea.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dorothy",
+      "id": 594,
+      "arc": "n0594.arc",
+      "gender": "Female",
+      "file": "presets/Dorothy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Drew",
+      "id": 654,
+      "arc": "n0654.arc",
+      "gender": "Male",
+      "file": "presets/Drew.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Drunkard",
+      "id": 696,
+      "arc": "n0696.arc",
+      "gender": "Male",
+      "file": "presets/Drunkard.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dubois1",
+      "id": 527,
+      "arc": "n0527.arc",
+      "gender": "Male",
+      "file": "presets/Dubois1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Dudley",
+      "id": 600,
+      "arc": "n0600.arc",
+      "gender": "Male",
+      "file": "presets/Dudley.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Duke",
+      "id": 1016,
+      "arc": "n1016.arc",
+      "gender": "Male",
+      "file": "presets/Duke.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ecole",
+      "id": 1406,
+      "arc": "n1406.arc",
+      "gender": "Female",
+      "file": "presets/Ecole.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eddie",
+      "id": 2891,
+      "arc": "n2891.arc",
+      "gender": "Male",
+      "file": "presets/Eddie.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eddys",
+      "id": 3261,
+      "arc": "n3261.arc",
+      "gender": "Male",
+      "file": "presets/Eddys.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eden",
+      "id": 4774,
+      "arc": "n4774.arc",
+      "gender": "Male",
+      "file": "presets/Eden.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eileen",
+      "id": 598,
+      "arc": "n0598.arc",
+      "gender": "Female",
+      "file": "presets/Eileen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eje",
+      "id": 2955,
+      "arc": "n2955.arc",
+      "gender": "Female",
+      "file": "presets/Eje.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ekrem",
+      "id": 3114,
+      "arc": "n3114.arc",
+      "gender": "Male",
+      "file": "presets/Ekrem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ellen",
+      "id": 1041,
+      "arc": "n1041.arc",
+      "gender": "Female",
+      "file": "presets/Ellen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elliot0",
+      "id": 21,
+      "arc": "n0021.arc",
+      "gender": "Male",
+      "file": "presets/Elliot0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elliot1",
+      "id": 4917,
+      "arc": "n4917.arc",
+      "gender": "Male",
+      "file": "presets/Elliot1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elliot2",
+      "id": 4951,
+      "arc": "n4951.arc",
+      "gender": "Male",
+      "file": "presets/Elliot2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elliot3",
+      "id": 4976,
+      "arc": "n4976.arc",
+      "gender": "Male",
+      "file": "presets/Elliot3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elmer",
+      "id": 3140,
+      "arc": "n3140.arc",
+      "gender": "Male",
+      "file": "presets/Elmer.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elsen",
+      "id": 2903,
+      "arc": "n2903.arc",
+      "gender": "Male",
+      "file": "presets/Elsen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Elton",
+      "id": 602,
+      "arc": "n0602.arc",
+      "gender": "Male",
+      "file": "presets/Elton.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eluna",
+      "id": 4957,
+      "arc": "n4957.arc",
+      "gender": "Female",
+      "file": "presets/Eluna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eluned",
+      "id": 916,
+      "arc": "n0916.arc",
+      "gender": "Female",
+      "file": "presets/Eluned.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emerada0",
+      "id": 4501,
+      "arc": "n4501.arc",
+      "gender": "Female",
+      "file": "presets/Emerada0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emerada1",
+      "id": 4924,
+      "arc": "n4924.arc",
+      "gender": "Female",
+      "file": "presets/Emerada1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emerada2",
+      "id": 4968,
+      "arc": "n4968.arc",
+      "gender": "Female",
+      "file": "presets/Emerada2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emerada3",
+      "id": 4994,
+      "arc": "n4994.arc",
+      "gender": "Female",
+      "file": "presets/Emerada3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emil",
+      "id": 2851,
+      "arc": "n2851.arc",
+      "gender": "Male",
+      "file": "presets/Emil.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emilia",
+      "id": 1000,
+      "arc": "n1000.arc",
+      "gender": "Female",
+      "file": "presets/Emilia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emine",
+      "id": 4770,
+      "arc": "n4770.arc",
+      "gender": "Female",
+      "file": "presets/Emine.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Emporio",
+      "id": 1700,
+      "arc": "n1700.arc",
+      "gender": "Male",
+      "file": "presets/Emporio.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Endale",
+      "id": 2800,
+      "arc": "n2800.arc",
+      "gender": "Male",
+      "file": "presets/Endale.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Enf",
+      "id": 2861,
+      "arc": "n2861.arc",
+      "gender": "Male",
+      "file": "presets/Enf.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Enna",
+      "id": 556,
+      "arc": "n0556.arc",
+      "gender": "Male",
+      "file": "presets/Enna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ennis",
+      "id": 586,
+      "arc": "n0586.arc",
+      "gender": "Male",
+      "file": "presets/Ennis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Erdem",
+      "id": 3257,
+      "arc": "n3257.arc",
+      "gender": "Male",
+      "file": "presets/Erdem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Erudoan",
+      "id": 4775,
+      "arc": "n4775.arc",
+      "gender": "Male",
+      "file": "presets/Erudoan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Esen",
+      "id": 3269,
+      "arc": "n3269.arc",
+      "gender": "Female",
+      "file": "presets/Esen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eterna",
+      "id": 1303,
+      "arc": "n1303.arc",
+      "gender": "Female",
+      "file": "presets/Eterna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ethan",
+      "id": 2882,
+      "arc": "n2882.arc",
+      "gender": "Male",
+      "file": "presets/Ethan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ethel",
+      "id": 593,
+      "arc": "n0593.arc",
+      "gender": "Female",
+      "file": "presets/Ethel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Etna",
+      "id": 2511,
+      "arc": "n2511.arc",
+      "gender": "Female",
+      "file": "presets/Etna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eugene",
+      "id": 1607,
+      "arc": "n1607.arc",
+      "gender": "Male",
+      "file": "presets/Eugene.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eunike",
+      "id": 4742,
+      "arc": "n4742.arc",
+      "gender": "Female",
+      "file": "presets/Eunike.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Eva",
+      "id": 2908,
+      "arc": "n2908.arc",
+      "gender": "Female",
+      "file": "presets/Eva.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Evey",
+      "id": 2503,
+      "arc": "n2503.arc",
+      "gender": "Female",
+      "file": "presets/Evey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Evren",
+      "id": 3254,
+      "arc": "n3254.arc",
+      "gender": "Female",
+      "file": "presets/Evren.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fabio0",
+      "id": 12,
+      "arc": "n0012.arc",
+      "gender": "Male",
+      "file": "presets/Fabio0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fabio1",
+      "id": 4961,
+      "arc": "n4961.arc",
+      "gender": "Male",
+      "file": "presets/Fabio1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Falk",
+      "id": 713,
+      "arc": "n0713.arc",
+      "gender": "Male",
+      "file": "presets/Falk.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Federico",
+      "id": 1302,
+      "arc": "n1302.arc",
+      "gender": "Male",
+      "file": "presets/Federico.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Felix",
+      "id": 2850,
+      "arc": "n2850.arc",
+      "gender": "Male",
+      "file": "presets/Felix.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "FemalePriest",
+      "id": 546,
+      "arc": "n0546.arc",
+      "gender": "Female",
+      "file": "presets/FemalePriest.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "FemaleSoldier0",
+      "id": 538,
+      "arc": "n0538.arc",
+      "gender": "Female",
+      "file": "presets/FemaleSoldier0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fergal",
+      "id": 4756,
+      "arc": "n4756.arc",
+      "gender": "Male",
+      "file": "presets/Fergal.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ferguson",
+      "id": 1002,
+      "arc": "n1002.arc",
+      "gender": "Male",
+      "file": "presets/Ferguson.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Finbar",
+      "id": 2606,
+      "arc": "n2606.arc",
+      "gender": "Male",
+      "file": "presets/Finbar.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fionn",
+      "id": 2507,
+      "arc": "n2507.arc",
+      "gender": "Male",
+      "file": "presets/Fionn.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Flannan",
+      "id": 2504,
+      "arc": "n2504.arc",
+      "gender": "Male",
+      "file": "presets/Flannan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Flavell",
+      "id": 1501,
+      "arc": "n1501.arc",
+      "gender": "Female",
+      "file": "presets/Flavell.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fran",
+      "id": 2803,
+      "arc": "n2803.arc",
+      "gender": "Male",
+      "file": "presets/Fran.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Francesca",
+      "id": 1618,
+      "arc": "n1618.arc",
+      "gender": "Female",
+      "file": "presets/Francesca.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Fred",
+      "id": 3263,
+      "arc": "n3263.arc",
+      "gender": "Male",
+      "file": "presets/Fred.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Freddy",
+      "id": 1021,
+      "arc": "n1021.arc",
+      "gender": "Male",
+      "file": "presets/Freddy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Freud",
+      "id": 1210,
+      "arc": "n1210.arc",
+      "gender": "Male",
+      "file": "presets/Freud.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Freya",
+      "id": 519,
+      "arc": "n0519.arc",
+      "gender": "Female",
+      "file": "presets/Freya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gallip",
+      "id": 3145,
+      "arc": "n3145.arc",
+      "gender": "Male",
+      "file": "presets/Gallip.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gas",
+      "id": 2550,
+      "arc": "n2550.arc",
+      "gender": "Male",
+      "file": "presets/Gas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gash",
+      "id": 1407,
+      "arc": "n1407.arc",
+      "gender": "Male",
+      "file": "presets/Gash.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gavan",
+      "id": 4761,
+      "arc": "n4761.arc",
+      "gender": "Male",
+      "file": "presets/Gavan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gearoid0",
+      "id": 23,
+      "arc": "n0023.arc",
+      "gender": "Male",
+      "file": "presets/Gearoid0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gearoid1",
+      "id": 4973,
+      "arc": "n4973.arc",
+      "gender": "Male",
+      "file": "presets/Gearoid1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "GearoidsEscortGuard0",
+      "id": 4751,
+      "arc": "n4751.arc",
+      "gender": "Male",
+      "file": "presets/GearoidsEscortGuard0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "GearoidsEscortGuard1",
+      "id": 4752,
+      "arc": "n4752.arc",
+      "gender": "Male",
+      "file": "presets/GearoidsEscortGuard1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "GearoidsEscortGuard2",
+      "id": 4763,
+      "arc": "n4763.arc",
+      "gender": "Male",
+      "file": "presets/GearoidsEscortGuard2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gerald",
+      "id": 2954,
+      "arc": "n2954.arc",
+      "gender": "Male",
+      "file": "presets/Gerald.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gerd0",
+      "id": 4958,
+      "arc": "n4958.arc",
+      "gender": "Male",
+      "file": "presets/Gerd0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gerd1",
+      "id": 7,
+      "arc": "n0007.arc",
+      "gender": "Male",
+      "file": "presets/Gerd1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Geren",
+      "id": 3146,
+      "arc": "n3146.arc",
+      "gender": "Female",
+      "file": "presets/Geren.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gerhard",
+      "id": 32,
+      "arc": "n0032.arc",
+      "gender": "Male",
+      "file": "presets/Gerhard.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gershwin",
+      "id": 1037,
+      "arc": "n1037.arc",
+      "gender": "Male",
+      "file": "presets/Gershwin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gibson",
+      "id": 1505,
+      "arc": "n1505.arc",
+      "gender": "Male",
+      "file": "presets/Gibson.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gilliam",
+      "id": 1032,
+      "arc": "n1032.arc",
+      "gender": "Male",
+      "file": "presets/Gilliam.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gillian0",
+      "id": 30,
+      "arc": "n0030.arc",
+      "gender": "Female",
+      "file": "presets/Gillian0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gillian1",
+      "id": 4900,
+      "arc": "n4900.arc",
+      "gender": "Female",
+      "file": "presets/Gillian1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gillian2",
+      "id": 4921,
+      "arc": "n4921.arc",
+      "gender": "Female",
+      "file": "presets/Gillian2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gillian3",
+      "id": 4991,
+      "arc": "n4991.arc",
+      "gender": "Female",
+      "file": "presets/Gillian3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gilroy",
+      "id": 2751,
+      "arc": "n2751.arc",
+      "gender": "Male",
+      "file": "presets/Gilroy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ginette",
+      "id": 3251,
+      "arc": "n3251.arc",
+      "gender": "Female",
+      "file": "presets/Ginette.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Giselle",
+      "id": 1615,
+      "arc": "n1615.arc",
+      "gender": "Female",
+      "file": "presets/Giselle.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Glenis",
+      "id": 562,
+      "arc": "n0562.arc",
+      "gender": "Female",
+      "file": "presets/Glenis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Glenner",
+      "id": 918,
+      "arc": "n0918.arc",
+      "gender": "Female",
+      "file": "presets/Glenner.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gloria",
+      "id": 1208,
+      "arc": "n1208.arc",
+      "gender": "Female",
+      "file": "presets/Gloria.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gobinet",
+      "id": 557,
+      "arc": "n0557.arc",
+      "gender": "Female",
+      "file": "presets/Gobinet.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Goltas",
+      "id": 1504,
+      "arc": "n1504.arc",
+      "gender": "Male",
+      "file": "presets/Goltas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gon",
+      "id": 2553,
+      "arc": "n2553.arc",
+      "gender": "Male",
+      "file": "presets/Gon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gordon",
+      "id": 1309,
+      "arc": "n1309.arc",
+      "gender": "Male",
+      "file": "presets/Gordon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gort",
+      "id": 1703,
+      "arc": "n1703.arc",
+      "gender": "Male",
+      "file": "presets/Gort.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gray",
+      "id": 1500,
+      "arc": "n1500.arc",
+      "gender": "Male",
+      "file": "presets/Gray.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gregory0",
+      "id": 4706,
+      "arc": "n4706.arc",
+      "gender": "Male",
+      "file": "presets/Gregory0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gregory1",
+      "id": 4979,
+      "arc": "n4979.arc",
+      "gender": "Male",
+      "file": "presets/Gregory1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gunther",
+      "id": 2401,
+      "arc": "n2401.arc",
+      "gender": "Male",
+      "file": "presets/Gunther.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gurdolin0",
+      "id": 4915,
+      "arc": "n4915.arc",
+      "gender": "Male",
+      "file": "presets/Gurdolin0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gurdolin1",
+      "id": 4950,
+      "arc": "n4950.arc",
+      "gender": "Male",
+      "file": "presets/Gurdolin1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gurdolin2",
+      "id": 4975,
+      "arc": "n4975.arc",
+      "gender": "Male",
+      "file": "presets/Gurdolin2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gurdolin3",
+      "id": 501,
+      "arc": "n0501.arc",
+      "gender": "Male",
+      "file": "presets/Gurdolin3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Gurdolincelebrating3rdAnniversary",
+      "id": 4912,
+      "arc": "n4912.arc",
+      "gender": "Male",
+      "file": "presets/Gurdolincelebrating3rdAnniversary.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Guy",
+      "id": 595,
+      "arc": "n0595.arc",
+      "gender": "Male",
+      "file": "presets/Guy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hamza",
+      "id": 2909,
+      "arc": "n2909.arc",
+      "gender": "Male",
+      "file": "presets/Hamza.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hancock",
+      "id": 1020,
+      "arc": "n1020.arc",
+      "gender": "Male",
+      "file": "presets/Hancock.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hannah",
+      "id": 1611,
+      "arc": "n1611.arc",
+      "gender": "Female",
+      "file": "presets/Hannah.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Harold",
+      "id": 1202,
+      "arc": "n1202.arc",
+      "gender": "Male",
+      "file": "presets/Harold.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Harriet",
+      "id": 3141,
+      "arc": "n3141.arc",
+      "gender": "Female",
+      "file": "presets/Harriet.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Harvey",
+      "id": 4700,
+      "arc": "n4700.arc",
+      "gender": "Male",
+      "file": "presets/Harvey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hawthorne",
+      "id": 1614,
+      "arc": "n1614.arc",
+      "gender": "Male",
+      "file": "presets/Hawthorne.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hayal",
+      "id": 592,
+      "arc": "n0592.arc",
+      "gender": "Male",
+      "file": "presets/Hayal.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hayden",
+      "id": 1508,
+      "arc": "n1508.arc",
+      "gender": "Male",
+      "file": "presets/Hayden.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Heather",
+      "id": 678,
+      "arc": "n0678.arc",
+      "gender": "Female",
+      "file": "presets/Heather.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hefina",
+      "id": 915,
+      "arc": "n0915.arc",
+      "gender": "Female",
+      "file": "presets/Hefina.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Heinz0",
+      "id": 4959,
+      "arc": "n4959.arc",
+      "gender": "Male",
+      "file": "presets/Heinz0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Heinz1",
+      "id": 4986,
+      "arc": "n4986.arc",
+      "gender": "Male",
+      "file": "presets/Heinz1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Heinz2",
+      "id": 8,
+      "arc": "n0008.arc",
+      "gender": "Male",
+      "file": "presets/Heinz2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Henin",
+      "id": 2556,
+      "arc": "n2556.arc",
+      "gender": "Male",
+      "file": "presets/Henin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Henry",
+      "id": 1305,
+      "arc": "n1305.arc",
+      "gender": "Male",
+      "file": "presets/Henry.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hester",
+      "id": 590,
+      "arc": "n0590.arc",
+      "gender": "Female",
+      "file": "presets/Hester.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Heston",
+      "id": 1906,
+      "arc": "n1906.arc",
+      "gender": "Male",
+      "file": "presets/Heston.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hicks",
+      "id": 1040,
+      "arc": "n1040.arc",
+      "gender": "Male",
+      "file": "presets/Hicks.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "HidingGurdolin",
+      "id": 4911,
+      "arc": "n4911.arc",
+      "gender": "Male",
+      "file": "presets/HidingGurdolin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hilde",
+      "id": 1015,
+      "arc": "n1015.arc",
+      "gender": "Female",
+      "file": "presets/Hilde.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Holya0",
+      "id": 3153,
+      "arc": "n3153.arc",
+      "gender": "Female",
+      "file": "presets/Holya0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Holya1",
+      "id": 613,
+      "arc": "n0613.arc",
+      "gender": "Female",
+      "file": "presets/Holya1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hough",
+      "id": 2554,
+      "arc": "n2554.arc",
+      "gender": "Female",
+      "file": "presets/Hough.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Hunter0",
+      "id": 541,
+      "arc": "n0541.arc",
+      "gender": "Male",
+      "file": "presets/Hunter0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ide",
+      "id": 4758,
+      "arc": "n4758.arc",
+      "gender": "Female",
+      "file": "presets/Ide.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ifa",
+      "id": 563,
+      "arc": "n0563.arc",
+      "gender": "Female",
+      "file": "presets/Ifa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ilmaz",
+      "id": 3273,
+      "arc": "n3273.arc",
+      "gender": "Male",
+      "file": "presets/Ilmaz.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Inataya",
+      "id": 554,
+      "arc": "n0554.arc",
+      "gender": "Male",
+      "file": "presets/Inataya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ines",
+      "id": 2858,
+      "arc": "n2858.arc",
+      "gender": "Female",
+      "file": "presets/Ines.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ingrid",
+      "id": 2902,
+      "arc": "n2902.arc",
+      "gender": "Female",
+      "file": "presets/Ingrid.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Iosef",
+      "id": 2302,
+      "arc": "n2302.arc",
+      "gender": "Male",
+      "file": "presets/Iosef.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ira0",
+      "id": 3151,
+      "arc": "n3151.arc",
+      "gender": "Female",
+      "file": "presets/Ira0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ira1",
+      "id": 610,
+      "arc": "n0610.arc",
+      "gender": "Female",
+      "file": "presets/Ira1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Iris",
+      "id": 6,
+      "arc": "n0006.arc",
+      "gender": "Female",
+      "file": "presets/Iris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Iruva",
+      "id": 2852,
+      "arc": "n2852.arc",
+      "gender": "Female",
+      "file": "presets/Iruva.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isaac",
+      "id": 550,
+      "arc": "n0550.arc",
+      "gender": "Male",
+      "file": "presets/Isaac.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isabel",
+      "id": 1802,
+      "arc": "n1802.arc",
+      "gender": "Female",
+      "file": "presets/Isabel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isap",
+      "id": 1622,
+      "arc": "n1622.arc",
+      "gender": "Male",
+      "file": "presets/Isap.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isel0",
+      "id": 3002,
+      "arc": "n3002.arc",
+      "gender": "Female",
+      "file": "presets/Isel0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isel1",
+      "id": 608,
+      "arc": "n0608.arc",
+      "gender": "Female",
+      "file": "presets/Isel1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Isetto",
+      "id": 3103,
+      "arc": "n3103.arc",
+      "gender": "Male",
+      "file": "presets/Isetto.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ivan",
+      "id": 4503,
+      "arc": "n4503.arc",
+      "gender": "Male",
+      "file": "presets/Ivan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ivey",
+      "id": 3260,
+      "arc": "n3260.arc",
+      "gender": "Female",
+      "file": "presets/Ivey.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jan",
+      "id": 3259,
+      "arc": "n3259.arc",
+      "gender": "Male",
+      "file": "presets/Jan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jared",
+      "id": 708,
+      "arc": "n0708.arc",
+      "gender": "Male",
+      "file": "presets/Jared.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jasper",
+      "id": 3143,
+      "arc": "n3143.arc",
+      "gender": "Male",
+      "file": "presets/Jasper.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jemir",
+      "id": 3253,
+      "arc": "n3253.arc",
+      "gender": "Male",
+      "file": "presets/Jemir.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jenna",
+      "id": 589,
+      "arc": "n0589.arc",
+      "gender": "Female",
+      "file": "presets/Jenna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Joanna",
+      "id": 1009,
+      "arc": "n1009.arc",
+      "gender": "Female",
+      "file": "presets/Joanna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Joaquim",
+      "id": 2953,
+      "arc": "n2953.arc",
+      "gender": "Male",
+      "file": "presets/Joaquim.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Johann",
+      "id": 1705,
+      "arc": "n1705.arc",
+      "gender": "Male",
+      "file": "presets/Johann.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Johoya",
+      "id": 698,
+      "arc": "n0698.arc",
+      "gender": "Female",
+      "file": "presets/Johoya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jonas",
+      "id": 910,
+      "arc": "n0910.arc",
+      "gender": "Male",
+      "file": "presets/Jonas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Jordan",
+      "id": 1707,
+      "arc": "n1707.arc",
+      "gender": "Male",
+      "file": "presets/Jordan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Joseph",
+      "id": 4,
+      "arc": "n0004.arc",
+      "gender": "Male",
+      "file": "presets/Joseph.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Josephine",
+      "id": 2957,
+      "arc": "n2957.arc",
+      "gender": "Female",
+      "file": "presets/Josephine.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Josh",
+      "id": 1311,
+      "arc": "n1311.arc",
+      "gender": "Male",
+      "file": "presets/Josh.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Judith",
+      "id": 588,
+      "arc": "n0588.arc",
+      "gender": "Female",
+      "file": "presets/Judith.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Julia",
+      "id": 4726,
+      "arc": "n4726.arc",
+      "gender": "Female",
+      "file": "presets/Julia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Julienne",
+      "id": 2108,
+      "arc": "n2108.arc",
+      "gender": "Female",
+      "file": "presets/Julienne.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Karen",
+      "id": 3264,
+      "arc": "n3264.arc",
+      "gender": "Female",
+      "file": "presets/Karen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Karno",
+      "id": 1019,
+      "arc": "n1019.arc",
+      "gender": "Male",
+      "file": "presets/Karno.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Keiku",
+      "id": 657,
+      "arc": "n0657.arc",
+      "gender": "Female",
+      "file": "presets/Keiku.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kemal0",
+      "id": 3152,
+      "arc": "n3152.arc",
+      "gender": "Male",
+      "file": "presets/Kemal0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kemal1",
+      "id": 612,
+      "arc": "n0612.arc",
+      "gender": "Male",
+      "file": "presets/Kemal1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kenan",
+      "id": 2956,
+      "arc": "n2956.arc",
+      "gender": "Male",
+      "file": "presets/Kenan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kennec",
+      "id": 1605,
+      "arc": "n1605.arc",
+      "gender": "Male",
+      "file": "presets/Kennec.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Khalil",
+      "id": 3054,
+      "arc": "n3054.arc",
+      "gender": "Male",
+      "file": "presets/Khalil.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kibiza",
+      "id": 1011,
+      "arc": "n1011.arc",
+      "gender": "Male",
+      "file": "presets/Kibiza.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kiefer",
+      "id": 521,
+      "arc": "n0521.arc",
+      "gender": "Male",
+      "file": "presets/Kiefer.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kieshildt",
+      "id": 15,
+      "arc": "n0015.arc",
+      "gender": "Male",
+      "file": "presets/Kieshildt.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kirsty0",
+      "id": 4513,
+      "arc": "n4513.arc",
+      "gender": "Female",
+      "file": "presets/Kirsty0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kirsty1",
+      "id": 4902,
+      "arc": "n4902.arc",
+      "gender": "Female",
+      "file": "presets/Kirsty1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kirsty2",
+      "id": 4923,
+      "arc": "n4923.arc",
+      "gender": "Female",
+      "file": "presets/Kirsty2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Kittredge",
+      "id": 1005,
+      "arc": "n1005.arc",
+      "gender": "Male",
+      "file": "presets/Kittredge.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Klaus0",
+      "id": 3,
+      "arc": "n0003.arc",
+      "gender": "Male",
+      "file": "presets/Klaus0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Klaus1",
+      "id": 4952,
+      "arc": "n4952.arc",
+      "gender": "Male",
+      "file": "presets/Klaus1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lapis",
+      "id": 1034,
+      "arc": "n1034.arc",
+      "gender": "Female",
+      "file": "presets/Lapis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lara",
+      "id": 1814,
+      "arc": "n1814.arc",
+      "gender": "Female",
+      "file": "presets/Lara.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Laura",
+      "id": 2901,
+      "arc": "n2901.arc",
+      "gender": "Female",
+      "file": "presets/Laura.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Leeza",
+      "id": 2855,
+      "arc": "n2855.arc",
+      "gender": "Female",
+      "file": "presets/Leeza.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lent",
+      "id": 520,
+      "arc": "n0520.arc",
+      "gender": "Male",
+      "file": "presets/Lent.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Leo0",
+      "id": 5,
+      "arc": "n0005.arc",
+      "gender": "Male",
+      "file": "presets/Leo0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Leo1",
+      "id": 38,
+      "arc": "n0038.arc",
+      "gender": "Male",
+      "file": "presets/Leo1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Leo2",
+      "id": 40,
+      "arc": "n0040.arc",
+      "gender": "Male",
+      "file": "presets/Leo2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lewela",
+      "id": 2505,
+      "arc": "n2505.arc",
+      "gender": "Female",
+      "file": "presets/Lewela.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Liam",
+      "id": 3142,
+      "arc": "n3142.arc",
+      "gender": "Male",
+      "file": "presets/Liam.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier0",
+      "id": 565,
+      "arc": "n0565.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier1",
+      "id": 566,
+      "arc": "n0566.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier2",
+      "id": 567,
+      "arc": "n0567.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier3",
+      "id": 658,
+      "arc": "n0658.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier4",
+      "id": 659,
+      "arc": "n0659.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier5",
+      "id": 660,
+      "arc": "n0660.arc",
+      "gender": "Male",
+      "file": "presets/LiberationArmySoldier5.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LiberationArmySoldier6",
+      "id": 661,
+      "arc": "n0661.arc",
+      "gender": "Female",
+      "file": "presets/LiberationArmySoldier6.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessArisen0",
+      "id": 908,
+      "arc": "n0908.arc",
+      "gender": "Male",
+      "file": "presets/LifelessArisen0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessArisen1",
+      "id": 909,
+      "arc": "n0909.arc",
+      "gender": "Male",
+      "file": "presets/LifelessArisen1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessArisen3",
+      "id": 911,
+      "arc": "n0911.arc",
+      "gender": "Female",
+      "file": "presets/LifelessArisen3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessKnight0",
+      "id": 905,
+      "arc": "n0905.arc",
+      "gender": "Male",
+      "file": "presets/LifelessKnight0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessKnight1",
+      "id": 906,
+      "arc": "n0906.arc",
+      "gender": "Male",
+      "file": "presets/LifelessKnight1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessKnight2",
+      "id": 907,
+      "arc": "n0907.arc",
+      "gender": "Male",
+      "file": "presets/LifelessKnight2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessVillager0",
+      "id": 900,
+      "arc": "n0900.arc",
+      "gender": "Male",
+      "file": "presets/LifelessVillager0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessVillager1",
+      "id": 901,
+      "arc": "n0901.arc",
+      "gender": "Male",
+      "file": "presets/LifelessVillager1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessVillager2",
+      "id": 902,
+      "arc": "n0902.arc",
+      "gender": "Female",
+      "file": "presets/LifelessVillager2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessVillager3",
+      "id": 903,
+      "arc": "n0903.arc",
+      "gender": "Female",
+      "file": "presets/LifelessVillager3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LifelessVillager4",
+      "id": 904,
+      "arc": "n0904.arc",
+      "gender": "Male",
+      "file": "presets/LifelessVillager4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LightlyEquippedFemaleSoldier",
+      "id": 540,
+      "arc": "n0540.arc",
+      "gender": "Female",
+      "file": "presets/LightlyEquippedFemaleSoldier.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "LightlyEquippedSoldier",
+      "id": 539,
+      "arc": "n0539.arc",
+      "gender": "Male",
+      "file": "presets/LightlyEquippedSoldier.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Linus",
+      "id": 3265,
+      "arc": "n3265.arc",
+      "gender": "Male",
+      "file": "presets/Linus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lisa",
+      "id": 1048,
+      "arc": "n1048.arc",
+      "gender": "Female",
+      "file": "presets/Lisa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lise0",
+      "id": 13,
+      "arc": "n0013.arc",
+      "gender": "Female",
+      "file": "presets/Lise0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lise1",
+      "id": 4922,
+      "arc": "n4922.arc",
+      "gender": "Female",
+      "file": "presets/Lise1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lise2",
+      "id": 4954,
+      "arc": "n4954.arc",
+      "gender": "Female",
+      "file": "presets/Lise2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lise3",
+      "id": 4978,
+      "arc": "n4978.arc",
+      "gender": "Female",
+      "file": "presets/Lise3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Livian",
+      "id": 1603,
+      "arc": "n1603.arc",
+      "gender": "Female",
+      "file": "presets/Livian.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lluvia",
+      "id": 1046,
+      "arc": "n1046.arc",
+      "gender": "Female",
+      "file": "presets/Lluvia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Loeg",
+      "id": 22,
+      "arc": "n0022.arc",
+      "gender": "Male",
+      "file": "presets/Loeg.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Logan",
+      "id": 1017,
+      "arc": "n1017.arc",
+      "gender": "Male",
+      "file": "presets/Logan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lorcan",
+      "id": 917,
+      "arc": "n0917.arc",
+      "gender": "Male",
+      "file": "presets/Lorcan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lorna",
+      "id": 677,
+      "arc": "n0677.arc",
+      "gender": "Female",
+      "file": "presets/Lorna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lotta",
+      "id": 3113,
+      "arc": "n3113.arc",
+      "gender": "Female",
+      "file": "presets/Lotta.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Loura",
+      "id": 1300,
+      "arc": "n1300.arc",
+      "gender": "Female",
+      "file": "presets/Loura.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lucas",
+      "id": 3201,
+      "arc": "n3201.arc",
+      "gender": "Male",
+      "file": "presets/Lucas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Luchino0",
+      "id": 4704,
+      "arc": "n4704.arc",
+      "gender": "Male",
+      "file": "presets/Luchino0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Luchino1",
+      "id": 4980,
+      "arc": "n4980.arc",
+      "gender": "Male",
+      "file": "presets/Luchino1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lucina",
+      "id": 1023,
+      "arc": "n1023.arc",
+      "gender": "Female",
+      "file": "presets/Lucina.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lucinda",
+      "id": 2883,
+      "arc": "n2883.arc",
+      "gender": "Female",
+      "file": "presets/Lucinda.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lucy",
+      "id": 1621,
+      "arc": "n1621.arc",
+      "gender": "Female",
+      "file": "presets/Lucy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ludovika",
+      "id": 4735,
+      "arc": "n4735.arc",
+      "gender": "Female",
+      "file": "presets/Ludovika.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyam",
+      "id": 2754,
+      "arc": "n2754.arc",
+      "gender": "Male",
+      "file": "presets/Lyam.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyka0",
+      "id": 4993,
+      "arc": "n4993.arc",
+      "gender": "Female",
+      "file": "presets/Lyka0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyka1",
+      "id": 548,
+      "arc": "n0548.arc",
+      "gender": "Female",
+      "file": "presets/Lyka1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyka2",
+      "id": 715,
+      "arc": "n0715.arc",
+      "gender": "Female",
+      "file": "presets/Lyka2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyka3",
+      "id": 716,
+      "arc": "n0716.arc",
+      "gender": "Female",
+      "file": "presets/Lyka3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Lyonnet",
+      "id": 1804,
+      "arc": "n1804.arc",
+      "gender": "Female",
+      "file": "presets/Lyonnet.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Madeline",
+      "id": 591,
+      "arc": "n0591.arc",
+      "gender": "Female",
+      "file": "presets/Madeline.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Maeve",
+      "id": 2701,
+      "arc": "n2701.arc",
+      "gender": "Female",
+      "file": "presets/Maeve.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mahal",
+      "id": 1408,
+      "arc": "n1408.arc",
+      "gender": "Male",
+      "file": "presets/Mahal.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Maia",
+      "id": 2621,
+      "arc": "n2621.arc",
+      "gender": "Female",
+      "file": "presets/Maia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Majori",
+      "id": 1813,
+      "arc": "n1813.arc",
+      "gender": "Female",
+      "file": "presets/Majori.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Man510",
+      "id": 510,
+      "arc": "n0510.arc",
+      "gender": "Male",
+      "file": "presets/Man510.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Man511",
+      "id": 511,
+      "arc": "n0511.arc",
+      "gender": "Male",
+      "file": "presets/Man511.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marco",
+      "id": 4765,
+      "arc": "n4765.arc",
+      "gender": "Male",
+      "file": "presets/Marco.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marcus",
+      "id": 3102,
+      "arc": "n3102.arc",
+      "gender": "Male",
+      "file": "presets/Marcus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Margaret",
+      "id": 1617,
+      "arc": "n1617.arc",
+      "gender": "Female",
+      "file": "presets/Margaret.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marhon",
+      "id": 2506,
+      "arc": "n2506.arc",
+      "gender": "Male",
+      "file": "presets/Marhon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mario",
+      "id": 1213,
+      "arc": "n1213.arc",
+      "gender": "Male",
+      "file": "presets/Mario.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marisa0",
+      "id": 4725,
+      "arc": "n4725.arc",
+      "gender": "Female",
+      "file": "presets/Marisa0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marisa1",
+      "id": 4981,
+      "arc": "n4981.arc",
+      "gender": "Female",
+      "file": "presets/Marisa1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marquis",
+      "id": 518,
+      "arc": "n0518.arc",
+      "gender": "Male",
+      "file": "presets/Marquis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Marten",
+      "id": 578,
+      "arc": "n0578.arc",
+      "gender": "Male",
+      "file": "presets/Marten.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mary",
+      "id": 1044,
+      "arc": "n1044.arc",
+      "gender": "Female",
+      "file": "presets/Mary.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mavail",
+      "id": 2706,
+      "arc": "n2706.arc",
+      "gender": "Male",
+      "file": "presets/Mavail.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mayleaf0",
+      "id": 14,
+      "arc": "n0014.arc",
+      "gender": "Female",
+      "file": "presets/Mayleaf0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mayleaf1",
+      "id": 4925,
+      "arc": "n4925.arc",
+      "gender": "Female",
+      "file": "presets/Mayleaf1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mayleaf2",
+      "id": 4953,
+      "arc": "n4953.arc",
+      "gender": "Female",
+      "file": "presets/Mayleaf2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mayleaf3",
+      "id": 4977,
+      "arc": "n4977.arc",
+      "gender": "Female",
+      "file": "presets/Mayleaf3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "McCormick",
+      "id": 1033,
+      "arc": "n1033.arc",
+      "gender": "Male",
+      "file": "presets/McCormick.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "McMahon",
+      "id": 4755,
+      "arc": "n4755.arc",
+      "gender": "Male",
+      "file": "presets/McMahon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MegadoGuard0",
+      "id": 4772,
+      "arc": "n4772.arc",
+      "gender": "Male",
+      "file": "presets/MegadoGuard0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MegadoGuard1",
+      "id": 683,
+      "arc": "n0683.arc",
+      "gender": "Female",
+      "file": "presets/MegadoGuard1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MegadoGuard2",
+      "id": 684,
+      "arc": "n0684.arc",
+      "gender": "Male",
+      "file": "presets/MegadoGuard2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MegadoGuard3",
+      "id": 685,
+      "arc": "n0685.arc",
+      "gender": "Male",
+      "file": "presets/MegadoGuard3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Meirova0",
+      "id": 31,
+      "arc": "n0031.arc",
+      "gender": "Male",
+      "file": "presets/Meirova0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Meirova1",
+      "id": 4904,
+      "arc": "n4904.arc",
+      "gender": "Male",
+      "file": "presets/Meirova1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Meirova2",
+      "id": 4919,
+      "arc": "n4919.arc",
+      "gender": "Male",
+      "file": "presets/Meirova2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mel",
+      "id": 1008,
+      "arc": "n1008.arc",
+      "gender": "Female",
+      "file": "presets/Mel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Melissa",
+      "id": 1404,
+      "arc": "n1404.arc",
+      "gender": "Female",
+      "file": "presets/Melissa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mephis0",
+      "id": 4918,
+      "arc": "n4918.arc",
+      "gender": "Male",
+      "file": "presets/Mephis0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mephis1",
+      "id": 680,
+      "arc": "n0680.arc",
+      "gender": "Male",
+      "file": "presets/Mephis1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mertem",
+      "id": 3100,
+      "arc": "n3100.arc",
+      "gender": "Female",
+      "file": "presets/Mertem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Meryem",
+      "id": 4776,
+      "arc": "n4776.arc",
+      "gender": "Female",
+      "file": "presets/Meryem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Metrophanes",
+      "id": 2304,
+      "arc": "n2304.arc",
+      "gender": "Male",
+      "file": "presets/Metrophanes.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mia",
+      "id": 4766,
+      "arc": "n4766.arc",
+      "gender": "Female",
+      "file": "presets/Mia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Michaela",
+      "id": 2860,
+      "arc": "n2860.arc",
+      "gender": "Female",
+      "file": "presets/Michaela.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Milan",
+      "id": 2602,
+      "arc": "n2602.arc",
+      "gender": "Male",
+      "file": "presets/Milan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Milburn",
+      "id": 1018,
+      "arc": "n1018.arc",
+      "gender": "Male",
+      "file": "presets/Milburn.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Miles",
+      "id": 1612,
+      "arc": "n1612.arc",
+      "gender": "Male",
+      "file": "presets/Miles.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MilitaryPolice0",
+      "id": 686,
+      "arc": "n0686.arc",
+      "gender": "Male",
+      "file": "presets/MilitaryPolice0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MilitaryPolice1",
+      "id": 687,
+      "arc": "n0687.arc",
+      "gender": "Male",
+      "file": "presets/MilitaryPolice1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MilitaryPolice2",
+      "id": 688,
+      "arc": "n0688.arc",
+      "gender": "Male",
+      "file": "presets/MilitaryPolice2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MilitaryPolice3",
+      "id": 689,
+      "arc": "n0689.arc",
+      "gender": "Male",
+      "file": "presets/MilitaryPolice3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MilitaryPolice4",
+      "id": 690,
+      "arc": "n0690.arc",
+      "gender": "Male",
+      "file": "presets/MilitaryPolice4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Miranda",
+      "id": 1400,
+      "arc": "n1400.arc",
+      "gender": "Female",
+      "file": "presets/Miranda.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Miriam",
+      "id": 2905,
+      "arc": "n2905.arc",
+      "gender": "Female",
+      "file": "presets/Miriam.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Moana",
+      "id": 1039,
+      "arc": "n1039.arc",
+      "gender": "Female",
+      "file": "presets/Moana.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mole",
+      "id": 558,
+      "arc": "n0558.arc",
+      "gender": "Female",
+      "file": "presets/Mole.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mona",
+      "id": 2807,
+      "arc": "n2807.arc",
+      "gender": "Female",
+      "file": "presets/Mona.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mordred0",
+      "id": 2610,
+      "arc": "n2610.arc",
+      "gender": "Male",
+      "file": "presets/Mordred0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mordred1",
+      "id": 4974,
+      "arc": "n4974.arc",
+      "gender": "Male",
+      "file": "presets/Mordred1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Morgan",
+      "id": 706,
+      "arc": "n0706.arc",
+      "gender": "Male",
+      "file": "presets/Morgan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Morgana",
+      "id": 4511,
+      "arc": "n4511.arc",
+      "gender": "Female",
+      "file": "presets/Morgana.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Morris",
+      "id": 1004,
+      "arc": "n1004.arc",
+      "gender": "Male",
+      "file": "presets/Morris.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Morten",
+      "id": 528,
+      "arc": "n0528.arc",
+      "gender": "Male",
+      "file": "presets/Morten.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mubarak",
+      "id": 1503,
+      "arc": "n1503.arc",
+      "gender": "Male",
+      "file": "presets/Mubarak.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Muget",
+      "id": 3255,
+      "arc": "n3255.arc",
+      "gender": "Female",
+      "file": "presets/Muget.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Murad",
+      "id": 3256,
+      "arc": "n3256.arc",
+      "gender": "Male",
+      "file": "presets/Murad.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Musel0",
+      "id": 4509,
+      "arc": "n4509.arc",
+      "gender": "Female",
+      "file": "presets/Musel0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Musel1",
+      "id": 4972,
+      "arc": "n4972.arc",
+      "gender": "Female",
+      "file": "presets/Musel1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mustafa",
+      "id": 3108,
+      "arc": "n3108.arc",
+      "gender": "Male",
+      "file": "presets/Mustafa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Myra",
+      "id": 1306,
+      "arc": "n1306.arc",
+      "gender": "Female",
+      "file": "presets/Myra.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mysial0",
+      "id": 2,
+      "arc": "n0002.arc",
+      "gender": "Female",
+      "file": "presets/Mysial0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mysial1",
+      "id": 37,
+      "arc": "n0037.arc",
+      "gender": "Female",
+      "file": "presets/Mysial1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Mystera",
+      "id": 1204,
+      "arc": "n1204.arc",
+      "gender": "Female",
+      "file": "presets/Mystera.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "MysteriousGhost",
+      "id": 4908,
+      "arc": "n4908.arc",
+      "gender": "Male",
+      "file": "presets/MysteriousGhost.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nabal",
+      "id": 2106,
+      "arc": "n2106.arc",
+      "gender": "Male",
+      "file": "presets/Nabal.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nadia",
+      "id": 1811,
+      "arc": "n1811.arc",
+      "gender": "Female",
+      "file": "presets/Nadia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nancy",
+      "id": 1012,
+      "arc": "n1012.arc",
+      "gender": "Female",
+      "file": "presets/Nancy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Natalia",
+      "id": 4710,
+      "arc": "n4710.arc",
+      "gender": "Female",
+      "file": "presets/Natalia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nate",
+      "id": 714,
+      "arc": "n0714.arc",
+      "gender": "Male",
+      "file": "presets/Nate.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nathaniel",
+      "id": 1310,
+      "arc": "n1310.arc",
+      "gender": "Male",
+      "file": "presets/Nathaniel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nave",
+      "id": 2704,
+      "arc": "n2704.arc",
+      "gender": "Male",
+      "file": "presets/Nave.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Navido",
+      "id": 681,
+      "arc": "n0681.arc",
+      "gender": "Male",
+      "file": "presets/Navido.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nayajiku",
+      "id": 3050,
+      "arc": "n3050.arc",
+      "gender": "Female",
+      "file": "presets/Nayajiku.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nedo0",
+      "id": 29,
+      "arc": "n0029.arc",
+      "gender": "Male",
+      "file": "presets/Nedo0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nedo1",
+      "id": 4988,
+      "arc": "n4988.arc",
+      "gender": "Male",
+      "file": "presets/Nedo1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Neia",
+      "id": 1620,
+      "arc": "n1620.arc",
+      "gender": "Female",
+      "file": "presets/Neia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nelson",
+      "id": 1608,
+      "arc": "n1608.arc",
+      "gender": "Male",
+      "file": "presets/Nelson.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nestor",
+      "id": 1014,
+      "arc": "n1014.arc",
+      "gender": "Male",
+      "file": "presets/Nestor.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nicholas",
+      "id": 4764,
+      "arc": "n4764.arc",
+      "gender": "Male",
+      "file": "presets/Nicholas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nicola",
+      "id": 2100,
+      "arc": "n2100.arc",
+      "gender": "Female",
+      "file": "presets/Nicola.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nikki",
+      "id": 1308,
+      "arc": "n1308.arc",
+      "gender": "Female",
+      "file": "presets/Nikki.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nirvana",
+      "id": 1609,
+      "arc": "n1609.arc",
+      "gender": "Female",
+      "file": "presets/Nirvana.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Nora",
+      "id": 4753,
+      "arc": "n4753.arc",
+      "gender": "Female",
+      "file": "presets/Nora.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Norman",
+      "id": 1304,
+      "arc": "n1304.arc",
+      "gender": "Male",
+      "file": "presets/Norman.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Normel",
+      "id": 1507,
+      "arc": "n1507.arc",
+      "gender": "Male",
+      "file": "presets/Normel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Obren",
+      "id": 712,
+      "arc": "n0712.arc",
+      "gender": "Male",
+      "file": "presets/Obren.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Oengus",
+      "id": 2705,
+      "arc": "n2705.arc",
+      "gender": "Male",
+      "file": "presets/Oengus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "OffTimeGurdolin",
+      "id": 4910,
+      "arc": "n4910.arc",
+      "gender": "Male",
+      "file": "presets/OffTimeGurdolin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Oliver",
+      "id": 1809,
+      "arc": "n1809.arc",
+      "gender": "Male",
+      "file": "presets/Oliver.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ONeill",
+      "id": 1205,
+      "arc": "n1205.arc",
+      "gender": "Male",
+      "file": "presets/ONeill.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Oona",
+      "id": 2752,
+      "arc": "n2752.arc",
+      "gender": "Female",
+      "file": "presets/Oona.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ophelia",
+      "id": 4702,
+      "arc": "n4702.arc",
+      "gender": "Female",
+      "file": "presets/Ophelia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Orhan",
+      "id": 2804,
+      "arc": "n2804.arc",
+      "gender": "Male",
+      "file": "presets/Orhan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Oria",
+      "id": 2509,
+      "arc": "n2509.arc",
+      "gender": "Female",
+      "file": "presets/Oria.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Oswald",
+      "id": 1800,
+      "arc": "n1800.arc",
+      "gender": "Male",
+      "file": "presets/Oswald.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Owen",
+      "id": 1007,
+      "arc": "n1007.arc",
+      "gender": "Male",
+      "file": "presets/Owen.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ozgur",
+      "id": 2904,
+      "arc": "n2904.arc",
+      "gender": "Male",
+      "file": "presets/Ozgur.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pamela",
+      "id": 1003,
+      "arc": "n1003.arc",
+      "gender": "Female",
+      "file": "presets/Pamela.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pascal",
+      "id": 4771,
+      "arc": "n4771.arc",
+      "gender": "Male",
+      "file": "presets/Pascal.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Patricia",
+      "id": 1412,
+      "arc": "n1412.arc",
+      "gender": "Female",
+      "file": "presets/Patricia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Paul",
+      "id": 2910,
+      "arc": "n2910.arc",
+      "gender": "Male",
+      "file": "presets/Paul.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Paula",
+      "id": 4768,
+      "arc": "n4768.arc",
+      "gender": "Female",
+      "file": "presets/Paula.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Peddler",
+      "id": 509,
+      "arc": "n0509.arc",
+      "gender": "Male",
+      "file": "presets/Peddler.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pedro",
+      "id": 1301,
+      "arc": "n1301.arc",
+      "gender": "Male",
+      "file": "presets/Pedro.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pehr0",
+      "id": 3000,
+      "arc": "n3000.arc",
+      "gender": "Male",
+      "file": "presets/Pehr0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pehr1",
+      "id": 606,
+      "arc": "n0606.arc",
+      "gender": "Male",
+      "file": "presets/Pehr1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Percy",
+      "id": 3267,
+      "arc": "n3267.arc",
+      "gender": "Male",
+      "file": "presets/Percy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Persimmon",
+      "id": 1203,
+      "arc": "n1203.arc",
+      "gender": "Male",
+      "file": "presets/Persimmon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pieri",
+      "id": 577,
+      "arc": "n0577.arc",
+      "gender": "Male",
+      "file": "presets/Pieri.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pisarr",
+      "id": 2500,
+      "arc": "n2500.arc",
+      "gender": "Male",
+      "file": "presets/Pisarr.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Pitt",
+      "id": 1038,
+      "arc": "n1038.arc",
+      "gender": "Male",
+      "file": "presets/Pitt.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Plum0",
+      "id": 4962,
+      "arc": "n4962.arc",
+      "gender": "Female",
+      "file": "presets/Plum0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Plum1",
+      "id": 500,
+      "arc": "n0500.arc",
+      "gender": "Female",
+      "file": "presets/Plum1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Poe",
+      "id": 1803,
+      "arc": "n1803.arc",
+      "gender": "Male",
+      "file": "presets/Poe.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Priest0",
+      "id": 545,
+      "arc": "n0545.arc",
+      "gender": "Male",
+      "file": "presets/Priest0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Quintus",
+      "id": 34,
+      "arc": "n0034.arc",
+      "gender": "Male",
+      "file": "presets/Quintus.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Randolf",
+      "id": 3300,
+      "arc": "n3300.arc",
+      "gender": "Male",
+      "file": "presets/Randolf.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Raul",
+      "id": 1601,
+      "arc": "n1601.arc",
+      "gender": "Male",
+      "file": "presets/Raul.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Raven",
+      "id": 2952,
+      "arc": "n2952.arc",
+      "gender": "Male",
+      "file": "presets/Raven.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ray0",
+      "id": 3120,
+      "arc": "n3120.arc",
+      "gender": "Female",
+      "file": "presets/Ray0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ray1",
+      "id": 4955,
+      "arc": "n4955.arc",
+      "gender": "Male",
+      "file": "presets/Ray1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Raymond",
+      "id": 710,
+      "arc": "n0710.arc",
+      "gender": "Male",
+      "file": "presets/Raymond.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Razanailt",
+      "id": 2501,
+      "arc": "n2501.arc",
+      "gender": "Female",
+      "file": "presets/Razanailt.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Regina",
+      "id": 1704,
+      "arc": "n1704.arc",
+      "gender": "Female",
+      "file": "presets/Regina.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Reich",
+      "id": 2607,
+      "arc": "n2607.arc",
+      "gender": "Male",
+      "file": "presets/Reich.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Renton0",
+      "id": 1029,
+      "arc": "n1029.arc",
+      "gender": "Male",
+      "file": "presets/Renton0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Renton1",
+      "id": 4906,
+      "arc": "n4906.arc",
+      "gender": "Male",
+      "file": "presets/Renton1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Revento",
+      "id": 599,
+      "arc": "n0599.arc",
+      "gender": "Male",
+      "file": "presets/Revento.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Riagan",
+      "id": 2512,
+      "arc": "n2512.arc",
+      "gender": "Male",
+      "file": "presets/Riagan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ricardo",
+      "id": 2854,
+      "arc": "n2854.arc",
+      "gender": "Male",
+      "file": "presets/Ricardo.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rick",
+      "id": 1807,
+      "arc": "n1807.arc",
+      "gender": "Male",
+      "file": "presets/Rick.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ridley",
+      "id": 1903,
+      "arc": "n1903.arc",
+      "gender": "Male",
+      "file": "presets/Ridley.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ringdeel0",
+      "id": 4502,
+      "arc": "n4502.arc",
+      "gender": "Female",
+      "file": "presets/Ringdeel0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ringdeel1",
+      "id": 4969,
+      "arc": "n4969.arc",
+      "gender": "Female",
+      "file": "presets/Ringdeel1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rocher",
+      "id": 1706,
+      "arc": "n1706.arc",
+      "gender": "Male",
+      "file": "presets/Rocher.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rolf",
+      "id": 2402,
+      "arc": "n2402.arc",
+      "gender": "Male",
+      "file": "presets/Rolf.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rondejeel0",
+      "id": 4508,
+      "arc": "n4508.arc",
+      "gender": "Male",
+      "file": "presets/Rondejeel0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rondejeel1",
+      "id": 4987,
+      "arc": "n4987.arc",
+      "gender": "Male",
+      "file": "presets/Rondejeel1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rosa",
+      "id": 1201,
+      "arc": "n1201.arc",
+      "gender": "Female",
+      "file": "presets/Rosa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ross",
+      "id": 3052,
+      "arc": "n3052.arc",
+      "gender": "Male",
+      "file": "presets/Ross.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "RothgillSoldier0",
+      "id": 665,
+      "arc": "n0665.arc",
+      "gender": "Male",
+      "file": "presets/RothgillSoldier0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "RothgillSoldier1",
+      "id": 666,
+      "arc": "n0666.arc",
+      "gender": "Male",
+      "file": "presets/RothgillSoldier1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "RothgillSoldier2",
+      "id": 667,
+      "arc": "n0667.arc",
+      "gender": "Female",
+      "file": "presets/RothgillSoldier2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Roy",
+      "id": 1604,
+      "arc": "n1604.arc",
+      "gender": "Male",
+      "file": "presets/Roy.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Rudolfo",
+      "id": 4500,
+      "arc": "n4500.arc",
+      "gender": "Male",
+      "file": "presets/Rudolfo.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sadie",
+      "id": 2884,
+      "arc": "n2884.arc",
+      "gender": "Female",
+      "file": "presets/Sadie.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sago",
+      "id": 3262,
+      "arc": "n3262.arc",
+      "gender": "Male",
+      "file": "presets/Sago.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Salamis",
+      "id": 1812,
+      "arc": "n1812.arc",
+      "gender": "Male",
+      "file": "presets/Salamis.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sally",
+      "id": 4709,
+      "arc": "n4709.arc",
+      "gender": "Female",
+      "file": "presets/Sally.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Samantha",
+      "id": 4956,
+      "arc": "n4956.arc",
+      "gender": "Female",
+      "file": "presets/Samantha.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Samuel",
+      "id": 3109,
+      "arc": "n3109.arc",
+      "gender": "Male",
+      "file": "presets/Samuel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sanya",
+      "id": 1409,
+      "arc": "n1409.arc",
+      "gender": "Female",
+      "file": "presets/Sanya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sara",
+      "id": 3107,
+      "arc": "n3107.arc",
+      "gender": "Female",
+      "file": "presets/Sara.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ScaredMan",
+      "id": 699,
+      "arc": "n0699.arc",
+      "gender": "Male",
+      "file": "presets/ScaredMan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Scherzo",
+      "id": 1905,
+      "arc": "n1905.arc",
+      "gender": "Male",
+      "file": "presets/Scherzo.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Scylla",
+      "id": 3272,
+      "arc": "n3272.arc",
+      "gender": "Female",
+      "file": "presets/Scylla.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Seabell0",
+      "id": 1042,
+      "arc": "n1042.arc",
+      "gender": "Male",
+      "file": "presets/Seabell0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Seabell1",
+      "id": 4967,
+      "arc": "n4967.arc",
+      "gender": "Male",
+      "file": "presets/Seabell1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sean",
+      "id": 2892,
+      "arc": "n2892.arc",
+      "gender": "Male",
+      "file": "presets/Sean.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sebastian",
+      "id": 1043,
+      "arc": "n1043.arc",
+      "gender": "Male",
+      "file": "presets/Sebastian.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Seda",
+      "id": 2862,
+      "arc": "n2862.arc",
+      "gender": "Female",
+      "file": "presets/Seda.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Selim",
+      "id": 707,
+      "arc": "n0707.arc",
+      "gender": "Male",
+      "file": "presets/Selim.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Selma",
+      "id": 2950,
+      "arc": "n2950.arc",
+      "gender": "Female",
+      "file": "presets/Selma.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sema",
+      "id": 3351,
+      "arc": "n3351.arc",
+      "gender": "Female",
+      "file": "presets/Sema.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Seneka0",
+      "id": 1013,
+      "arc": "n1013.arc",
+      "gender": "Female",
+      "file": "presets/Seneka0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Seneka1",
+      "id": 4963,
+      "arc": "n4963.arc",
+      "gender": "Female",
+      "file": "presets/Seneka1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sera",
+      "id": 2103,
+      "arc": "n2103.arc",
+      "gender": "Female",
+      "file": "presets/Sera.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Serea",
+      "id": 1610,
+      "arc": "n1610.arc",
+      "gender": "Female",
+      "file": "presets/Serea.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Serik",
+      "id": 3115,
+      "arc": "n3115.arc",
+      "gender": "Male",
+      "file": "presets/Serik.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Serine",
+      "id": 3270,
+      "arc": "n3270.arc",
+      "gender": "Female",
+      "file": "presets/Serine.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shalom",
+      "id": 1616,
+      "arc": "n1616.arc",
+      "gender": "Female",
+      "file": "presets/Shalom.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sheelah",
+      "id": 3058,
+      "arc": "n3058.arc",
+      "gender": "Female",
+      "file": "presets/Sheelah.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shekel",
+      "id": 3053,
+      "arc": "n3053.arc",
+      "gender": "Female",
+      "file": "presets/Shekel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shelly0",
+      "id": 4711,
+      "arc": "n4711.arc",
+      "gender": "Female",
+      "file": "presets/Shelly0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shelly1",
+      "id": 4907,
+      "arc": "n4907.arc",
+      "gender": "Female",
+      "file": "presets/Shelly1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shelly2",
+      "id": 4914,
+      "arc": "n4914.arc",
+      "gender": "Female",
+      "file": "presets/Shelly2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shelly3",
+      "id": 4984,
+      "arc": "n4984.arc",
+      "gender": "Female",
+      "file": "presets/Shelly3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shelly4",
+      "id": 4995,
+      "arc": "n4995.arc",
+      "gender": "Female",
+      "file": "presets/Shelly4.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shem",
+      "id": 3252,
+      "arc": "n3252.arc",
+      "gender": "Male",
+      "file": "presets/Shem.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shena",
+      "id": 2703,
+      "arc": "n2703.arc",
+      "gender": "Female",
+      "file": "presets/Shena.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Shenai",
+      "id": 655,
+      "arc": "n0655.arc",
+      "gender": "Female",
+      "file": "presets/Shenai.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sheryn",
+      "id": 1810,
+      "arc": "n1810.arc",
+      "gender": "Female",
+      "file": "presets/Sheryn.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sidika",
+      "id": 2893,
+      "arc": "n2893.arc",
+      "gender": "Female",
+      "file": "presets/Sidika.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sisley",
+      "id": 1606,
+      "arc": "n1606.arc",
+      "gender": "Male",
+      "file": "presets/Sisley.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sly",
+      "id": 2951,
+      "arc": "n2951.arc",
+      "gender": "Male",
+      "file": "presets/Sly.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Soldier0",
+      "id": 536,
+      "arc": "n0536.arc",
+      "gender": "Male",
+      "file": "presets/Soldier0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Soldier1",
+      "id": 537,
+      "arc": "n0537.arc",
+      "gender": "Male",
+      "file": "presets/Soldier1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sonel0",
+      "id": 4916,
+      "arc": "n4916.arc",
+      "gender": "Male",
+      "file": "presets/Sonel0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sonel1",
+      "id": 582,
+      "arc": "n0582.arc",
+      "gender": "Male",
+      "file": "presets/Sonel1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sonia",
+      "id": 1026,
+      "arc": "n1026.arc",
+      "gender": "Female",
+      "file": "presets/Sonia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sonya",
+      "id": 1808,
+      "arc": "n1808.arc",
+      "gender": "Female",
+      "file": "presets/Sonya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sorcerer0",
+      "id": 543,
+      "arc": "n0543.arc",
+      "gender": "Male",
+      "file": "presets/Sorcerer0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sorcerer1",
+      "id": 544,
+      "arc": "n0544.arc",
+      "gender": "Female",
+      "file": "presets/Sorcerer1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Soule",
+      "id": 605,
+      "arc": "n0605.arc",
+      "gender": "Female",
+      "file": "presets/Soule.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Stark",
+      "id": 1902,
+      "arc": "n1902.arc",
+      "gender": "Male",
+      "file": "presets/Stark.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "StrangeMan",
+      "id": 507,
+      "arc": "n0507.arc",
+      "gender": "Male",
+      "file": "presets/StrangeMan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Suleiman",
+      "id": 3274,
+      "arc": "n3274.arc",
+      "gender": "Male",
+      "file": "presets/Suleiman.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sullivan",
+      "id": 561,
+      "arc": "n0561.arc",
+      "gender": "Male",
+      "file": "presets/Sullivan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sunika",
+      "id": 4773,
+      "arc": "n4773.arc",
+      "gender": "Male",
+      "file": "presets/Sunika.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sunny",
+      "id": 1701,
+      "arc": "n1701.arc",
+      "gender": "Female",
+      "file": "presets/Sunny.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Suronya",
+      "id": 2603,
+      "arc": "n2603.arc",
+      "gender": "Female",
+      "file": "presets/Suronya.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Susanna",
+      "id": 2105,
+      "arc": "n2105.arc",
+      "gender": "Female",
+      "file": "presets/Susanna.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Sven",
+      "id": 2403,
+      "arc": "n2403.arc",
+      "gender": "Male",
+      "file": "presets/Sven.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Tabitha",
+      "id": 2880,
+      "arc": "n2880.arc",
+      "gender": "Female",
+      "file": "presets/Tabitha.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Talcott",
+      "id": 1901,
+      "arc": "n1901.arc",
+      "gender": "Male",
+      "file": "presets/Talcott.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Tanel",
+      "id": 3119,
+      "arc": "n3119.arc",
+      "gender": "Male",
+      "file": "presets/Tanel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ted",
+      "id": 3147,
+      "arc": "n3147.arc",
+      "gender": "Male",
+      "file": "presets/Ted.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Terg",
+      "id": 2622,
+      "arc": "n2622.arc",
+      "gender": "Male",
+      "file": "presets/Terg.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Thales",
+      "id": 1209,
+      "arc": "n1209.arc",
+      "gender": "Male",
+      "file": "presets/Thales.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Thea",
+      "id": 3101,
+      "arc": "n3101.arc",
+      "gender": "Female",
+      "file": "presets/Thea.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Theodor",
+      "id": 10,
+      "arc": "n0010.arc",
+      "gender": "Male",
+      "file": "presets/Theodor.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Thomason",
+      "id": 2104,
+      "arc": "n2104.arc",
+      "gender": "Male",
+      "file": "presets/Thomason.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Thorin",
+      "id": 2604,
+      "arc": "n2604.arc",
+      "gender": "Male",
+      "file": "presets/Thorin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Thug",
+      "id": 692,
+      "arc": "n0692.arc",
+      "gender": "Male",
+      "file": "presets/Thug.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "ThugLeader",
+      "id": 693,
+      "arc": "n0693.arc",
+      "gender": "Male",
+      "file": "presets/ThugLeader.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Timel",
+      "id": 3271,
+      "arc": "n3271.arc",
+      "gender": "Male",
+      "file": "presets/Timel.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Tobias",
+      "id": 3111,
+      "arc": "n3111.arc",
+      "gender": "Male",
+      "file": "presets/Tobias.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Toby",
+      "id": 1506,
+      "arc": "n1506.arc",
+      "gender": "Male",
+      "file": "presets/Toby.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Tonio",
+      "id": 1010,
+      "arc": "n1010.arc",
+      "gender": "Male",
+      "file": "presets/Tonio.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Toreasa",
+      "id": 564,
+      "arc": "n0564.arc",
+      "gender": "Female",
+      "file": "presets/Toreasa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Toyugaru",
+      "id": 3266,
+      "arc": "n3266.arc",
+      "gender": "Male",
+      "file": "presets/Toyugaru.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "TravelingFemaleHunter",
+      "id": 542,
+      "arc": "n0542.arc",
+      "gender": "Female",
+      "file": "presets/TravelingFemaleHunter.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Travers0",
+      "id": 503,
+      "arc": "n0503.arc",
+      "gender": "Male",
+      "file": "presets/Travers0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Travers1",
+      "id": 718,
+      "arc": "n0718.arc",
+      "gender": "Male",
+      "file": "presets/Travers1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Ultan",
+      "id": 2605,
+      "arc": "n2605.arc",
+      "gender": "Male",
+      "file": "presets/Ultan.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Umit",
+      "id": 3202,
+      "arc": "n3202.arc",
+      "gender": "Male",
+      "file": "presets/Umit.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Urda",
+      "id": 1502,
+      "arc": "n1502.arc",
+      "gender": "Female",
+      "file": "presets/Urda.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vanessa0",
+      "id": 11,
+      "arc": "n0011.arc",
+      "gender": "Female",
+      "file": "presets/Vanessa0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vanessa1",
+      "id": 4960,
+      "arc": "n4960.arc",
+      "gender": "Female",
+      "file": "presets/Vanessa1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vanessa2",
+      "id": 4990,
+      "arc": "n4990.arc",
+      "gender": "Female",
+      "file": "presets/Vanessa2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vernon",
+      "id": 700,
+      "arc": "n0700.arc",
+      "gender": "Male",
+      "file": "presets/Vernon.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Versa",
+      "id": 604,
+      "arc": "n0604.arc",
+      "gender": "Female",
+      "file": "presets/Versa.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vicelot",
+      "id": 1006,
+      "arc": "n1006.arc",
+      "gender": "Male",
+      "file": "presets/Vicelot.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Victor",
+      "id": 2900,
+      "arc": "n2900.arc",
+      "gender": "Male",
+      "file": "presets/Victor.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Videlia",
+      "id": 2756,
+      "arc": "n2756.arc",
+      "gender": "Female",
+      "file": "presets/Videlia.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Volden",
+      "id": 1036,
+      "arc": "n1036.arc",
+      "gender": "Male",
+      "file": "presets/Volden.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Vora",
+      "id": 2552,
+      "arc": "n2552.arc",
+      "gender": "Female",
+      "file": "presets/Vora.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Walt",
+      "id": 4767,
+      "arc": "n4767.arc",
+      "gender": "Male",
+      "file": "presets/Walt.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Walter",
+      "id": 1200,
+      "arc": "n1200.arc",
+      "gender": "Male",
+      "file": "presets/Walter.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "WhiteKnight0",
+      "id": 504,
+      "arc": "n0504.arc",
+      "gender": "Male",
+      "file": "presets/WhiteKnight0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "WhiteKnight1",
+      "id": 505,
+      "arc": "n0505.arc",
+      "gender": "Male",
+      "file": "presets/WhiteKnight1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "WhiteKnight2",
+      "id": 506,
+      "arc": "n0506.arc",
+      "gender": "Male",
+      "file": "presets/WhiteKnight2.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "WhiteKnights3",
+      "id": 4729,
+      "arc": "n4729.arc",
+      "gender": "Male",
+      "file": "presets/WhiteKnights3.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Wilson",
+      "id": 547,
+      "arc": "n0547.arc",
+      "gender": "Male",
+      "file": "presets/Wilson.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Wine",
+      "id": 2508,
+      "arc": "n2508.arc",
+      "gender": "Male",
+      "file": "presets/Wine.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Winnie",
+      "id": 2609,
+      "arc": "n2609.arc",
+      "gender": "Female",
+      "file": "presets/Winnie.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Woman0",
+      "id": 512,
+      "arc": "n0512.arc",
+      "gender": "Female",
+      "file": "presets/Woman0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yanks",
+      "id": 1401,
+      "arc": "n1401.arc",
+      "gender": "Male",
+      "file": "presets/Yanks.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yonas",
+      "id": 3106,
+      "arc": "n3106.arc",
+      "gender": "Male",
+      "file": "presets/Yonas.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Youin",
+      "id": 2881,
+      "arc": "n2881.arc",
+      "gender": "Male",
+      "file": "presets/Youin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Youssef",
+      "id": 3352,
+      "arc": "n3352.arc",
+      "gender": "Male",
+      "file": "presets/Youssef.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yuiato0",
+      "id": 3150,
+      "arc": "n3150.arc",
+      "gender": "Male",
+      "file": "presets/Yuiato0.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yuiato1",
+      "id": 611,
+      "arc": "n0611.arc",
+      "gender": "Male",
+      "file": "presets/Yuiato1.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yuni",
+      "id": 1207,
+      "arc": "n1207.arc",
+      "gender": "Female",
+      "file": "presets/Yuni.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Yuri",
+      "id": 3051,
+      "arc": "n3051.arc",
+      "gender": "Male",
+      "file": "presets/Yuri.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zachary",
+      "id": 705,
+      "arc": "n0705.arc",
+      "gender": "Male",
+      "file": "presets/Zachary.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zef",
+      "id": 3301,
+      "arc": "n3301.arc",
+      "gender": "Male",
+      "file": "presets/Zef.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zeki",
+      "id": 2857,
+      "arc": "n2857.arc",
+      "gender": "Male",
+      "file": "presets/Zeki.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zeppeli",
+      "id": 1806,
+      "arc": "n1806.arc",
+      "gender": "Male",
+      "file": "presets/Zeppeli.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zerkin",
+      "id": 1035,
+      "arc": "n1035.arc",
+      "gender": "Male",
+      "file": "presets/Zerkin.dat",
+      "bytes": 23840
+    },
+    {
+      "name": "Zolta",
+      "id": 2608,
+      "arc": "n2608.arc",
+      "gender": "Female",
+      "file": "presets/Zolta.dat",
+      "bytes": 23840
+    }
+  ],
+  "failures": [
+    {
+      "name": "Babo",
+      "id": 2005,
+      "arc": "n2005.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Baranja",
+      "id": 2002,
+      "arc": "n2002.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "BlackKnight",
+      "id": 24,
+      "arc": "n0024.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Buggu",
+      "id": 2008,
+      "arc": "n2008.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "CaptainOrc",
+      "id": 2201,
+      "arc": "n2201.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "ChiefMandragora",
+      "id": 674,
+      "arc": "n0674.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Diamantes18",
+      "id": 18,
+      "arc": "n0018.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Dubois0",
+      "id": 517,
+      "arc": "n0517.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "DwarfOrc3",
+      "id": 682,
+      "arc": "n0682.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "FlowerChan",
+      "id": 673,
+      "arc": "n0673.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "GarrulousSkeleton",
+      "id": 4982,
+      "arc": "n4982.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "GeneralOrc",
+      "id": 2200,
+      "arc": "n2200.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "GiantRat",
+      "id": 668,
+      "arc": "n0668.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Gilstan",
+      "id": 2000,
+      "arc": "n2000.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Goblin",
+      "id": 2010,
+      "arc": "n2010.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Gogo",
+      "id": 2009,
+      "arc": "n2009.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Golgorran",
+      "id": 19,
+      "arc": "n0019.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "LingeringSkeleton",
+      "id": 523,
+      "arc": "n0523.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "MaleDeer",
+      "id": 670,
+      "arc": "n0670.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Mogok",
+      "id": 16,
+      "arc": "n0016.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "MysteriousGirl",
+      "id": 508,
+      "arc": "n0508.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Orc",
+      "id": 4749,
+      "arc": "n4749.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Orc0",
+      "id": 2202,
+      "arc": "n2202.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Orc1",
+      "id": 2203,
+      "arc": "n2203.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Orc2",
+      "id": 2204,
+      "arc": "n2204.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Ox",
+      "id": 672,
+      "arc": "n0672.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Peco",
+      "id": 581,
+      "arc": "n0581.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Pig",
+      "id": 671,
+      "arc": "n0671.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Rabbit",
+      "id": 669,
+      "arc": "n0669.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "SecondPawn",
+      "id": 9011,
+      "arc": "n9011.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Skeleton524",
+      "id": 524,
+      "arc": "n0524.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Skeleton525",
+      "id": 525,
+      "arc": "n0525.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Surabo",
+      "id": 2004,
+      "arc": "n2004.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "SuspiciousGoblin",
+      "id": 4748,
+      "arc": "n4748.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "TheWhiteDragon",
+      "id": 1,
+      "arc": "n0001.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Thomas",
+      "id": 514,
+      "arc": "n0514.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Torogga",
+      "id": 2006,
+      "arc": "n2006.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Ugau",
+      "id": 2001,
+      "arc": "n2001.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "WanderingSeeker",
+      "id": 502,
+      "arc": "n0502.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Wango",
+      "id": 2007,
+      "arc": "n2007.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "WearyHarpy",
+      "id": 526,
+      "arc": "n0526.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Zuhl",
+      "id": 17,
+      "arc": "n0017.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    },
+    {
+      "name": "Zutan",
+      "id": 2003,
+      "arc": "n2003.arc",
+      "error": "no .edt / *.3E894FE7 in archive"
+    }
+  ]
+}
